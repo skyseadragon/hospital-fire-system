@@ -1,0 +1,16 @@
+前端：（注意：前端版本必须和下面的指定版本一致）
+	node(v22.2.0)、npm(10.7.0)   
+	【node环境最好使用nvm进行管理，方便更换匹配的环境】
+	【nvm安装教程：https://blog.csdn.net/HuangsTing/article/details/113857145】
+java后端：（jdk1.8和jdk17均可，mysql5和mysql8均可，安装前需提前询问项目对应的版本）
+	jdk17【https://blog.csdn.net/tiehou/article/details/129575138】
+	jdk1.8【https://blog.csdn.net/weixin_44084189/article/details/98966787#:~:text=JDK1.8%20%E5%AE%89%E8%A3%85%E6%95%99】
+	mysql8【https://blog.csdn.net/m0_52559040/article/details/121843945】
+	maven【https://blog.csdn.net/qq_42006801/article/details/115640020】
+python后端：
+	python3.8 ~ 3.12均可 
+	【最好使用conda虚拟环境，方便更换匹配的环境：https://blog.csdn.net/weixin_43828245/article/details/124768518】
+
+其它：（可选）
+需要用到摄像头
+- rtsp-simple-server和ffmpeg【https://blog.csdn.net/ziele_008/article/details/125635762】

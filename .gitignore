@@ -1,0 +1,37 @@
+# IDE
+.idea/
+.vscode/
+__pycache__/
+*.iml
+*.iws
+*.ipr
+
+# Compiled files
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Build directories
+target/
+build/
+dist/
+out/
+
+# Logs
+*.log
+logs/
+
+# System files
+.DS_Store
+Thumbs.db 
+
+火灾检测-2Plus/
+测试包/
+web-file/file_store/
+
+# Dependencies
+node_modules/
